@@ -1,0 +1,23 @@
+{
+  "version": "1.0.1",
+  "server": {
+    "host": "188.127.241.74",
+    "port": 3879
+  },
+  "files": [
+    {
+      "path": "main.zip",
+      "url": "https://github.com/mrkifir/Launcher/releases/download/V1.0/main.zip",
+      "sha256": "",
+      "archive": true,
+      "extract_to": ""
+    },
+    {
+      "path": "patch.zip",
+      "url": "https://github.com/mrkifir/Launcher/releases/download/V1.0/patch.zip",
+      "sha256": "",
+      "archive": true,
+      "extract_to": ""
+    }
+  ]
+}
