@@ -49,8 +49,8 @@
     }
   ],
   "ui": {
-    "version": 5,
+    "version": 6,
     "url": "ui.zip",
-    "sha256": "736158547a8bd92396be34972c0ac80dbd0ed6aff0af8d8c525da84b0468859c"
+    "sha256": "d4e25beb3f6721192cc367116d4f10ff16f64130c78c89d032b8e5f7e82c2931"
   }
 }
