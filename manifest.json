@@ -25,6 +25,13 @@
       "sha256": "581a8c8bedb7bd79a5a350ab8e77cc8bc0c8d655ef9ab50acc8431e16b499197",
       "archive": true,
       "extract_to": ""
+    },
+    {
+      "path": "samp3.zip",
+      "url": "https://github.com/mrkifir/Launcher/releases/download/V1.0/samp3.zip",
+      "sha256": "36d36b701264f74e858358ef2f528f3b96d70277e9e4ea282af5fb8c40b5e8a0",
+      "archive": true,
+      "extract_to": ""
     }
   ]
 }
