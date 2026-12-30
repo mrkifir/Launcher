@@ -40,5 +40,10 @@
       "archive": true,
       "extract_to": ""
     }
-  ]
+  ],
+  "ui": {
+    "version": 2,
+    "url": "ui.zip",
+    "sha256": "6b12125e7c671f699b401783b703c05fe18b5433f356b9116654f380a2f1514a"
+  }
 }
