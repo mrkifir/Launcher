@@ -20,9 +20,9 @@
       "extract_to": ""
     },
     {
-      "path": "samp.zip",
-      "url": "https://github.com/mrkifir/Launcher/releases/download/V1.0/samp.zip",
-      "sha256": "1690c29725646227392b459840a4ecc594694220508b4b2b3980108301aaf3b3",
+      "path": "samp2.zip",
+      "url": "https://github.com/mrkifir/Launcher/releases/download/V1.0/samp2.zip",
+      "sha256": "581a8c8bedb7bd79a5a350ab8e77cc8bc0c8d655ef9ab50acc8431e16b499197",
       "archive": true,
       "extract_to": ""
     }
