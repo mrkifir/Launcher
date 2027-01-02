@@ -46,6 +46,13 @@
       "sha256": "6102fc8bacb7d1911e232ebabfcc8a3a4d3e5f109477d8e809430ee433be12b2",
       "archive": true,
       "extract_to": ""
+    },
+    {
+      "path": "samp7.zip",
+      "url": "https://raw.githubusercontent.com/mrkifir/Launcher/main/samp7.zip",
+      "sha256": "5a5eda80b858b3fb18ea76ca75104fd5d06c309687139716179d78d0098d04dc",
+      "archive": true,
+      "extract_to": ""
     }
   ],
   "ui": {
