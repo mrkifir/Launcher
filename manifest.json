@@ -41,9 +41,9 @@
       "extract_to": ""
     },
     {
-      "path": "samp6.zip",
-      "url": "https://raw.githubusercontent.com/mrkifir/Launcher/main/samp6.zip",
-      "sha256": "6102fc8bacb7d1911e232ebabfcc8a3a4d3e5f109477d8e809430ee433be12b2",
+      "path": "samp9.zip",
+      "url": "https://raw.githubusercontent.com/mrkifir/Launcher/main/samp9.zip",
+      "sha256": "96bf9688c427ef9f085bbc68e2576db6cd0b93c03f0322988a4e5f6d205a9017",
       "archive": true,
       "extract_to": ""
     },
@@ -56,8 +56,8 @@
     }
   ],
   "ui": {
-    "version": 21,
+    "version": 22,
     "url": "ui.zip",
-    "sha256": "92c3640a6af387d6cbb470dee6988229443faeaa5a020a08de6f73093335a05d"
+    "sha256": "3ec83f2301fb4bb64e88be045be55578a13f1f4192931b6b1f39bce47622e88b"
   }
 }
