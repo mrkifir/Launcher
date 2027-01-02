@@ -48,9 +48,9 @@
       "extract_to": ""
     },
     {
-      "path": "samp7.zip",
-      "url": "https://raw.githubusercontent.com/mrkifir/Launcher/main/samp7.zip",
-      "sha256": "5a5eda80b858b3fb18ea76ca75104fd5d06c309687139716179d78d0098d04dc",
+      "path": "samp8.zip",
+      "url": "https://raw.githubusercontent.com/mrkifir/Launcher/main/samp8.zip",
+      "sha256": "10f828601cfac68475accb9503d7b2ab2ea5b9d6f448d21b2f46a508afac60a7",
       "archive": true,
       "extract_to": ""
     }
